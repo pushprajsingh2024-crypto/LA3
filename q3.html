@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+  <form id="emailForm">
+    First Name: <input type="text" name="fname"><br><br>
+    Last Name: <input type="text" name="lname"><br><br>
+    
+    <button type="button" onclick="generateEmail(this.form)">Generate Email</button>
+  </form>
+
+  <p id="result"></p>
+
+  <footer>
+     Name: Pushpraj Singh and Reg No: 24BCE0044
+  </footer>
+
+  <script>
+    function generateEmail(form) {
+    
+      var first = form.elements["fname"].value;
+      var last = form.elements["lname"].value;
+
+      // String concatenation with + operator
+      var email = first + "." + last + "@park.edu";
+
+      // Displaying the result 
+      document.getElementById("result").innerHTML = "Generated: " + email;
+      form.reset();
+
+      // Set focus back to the first name field
+      form.elements["fname"].focus();
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+  Enter N: <input type="number" id="limit">
+  <button onclick="printNumbers()">Print Range</button>
+
+  <p id="output"></p>
+
+  <footer>
+    Name: Pushpraj singh and Reg No: 24BCE0044
+  </footer>
+
+  <script>
+    function printNumbers() {
+      // Get input and convert to integer
+      var n = parseInt(document.getElementById("limit").value);
+      
+      // Counter initialization
+      var counter = 1;
+      var text = "";
+
+      // While loop with condition checking
+      while (counter <= n) {
+        text += counter + " "; // Add number to string
+        counter++;           
+      }
+
+ 
+      document.getElementById("output").innerHTML = "Numbers: " + text;
+    }
+  </script>
+
+</body>
+</html>
